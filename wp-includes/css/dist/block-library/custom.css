@@ -1,0 +1,111 @@
+.hero-text h1 {
+  text-align: center !important;
+}
+
+.hero-text p {
+  text-align: justify !important;
+  padding: 0 10px !important;
+}
+
+.cta {
+  display: inline-block !important;
+  margin: 20px auto 0 !important;
+  text-align: center !important;
+}
+/* Por defecto ocultamos la imagen móvil */
+.hero-image-mobile {
+  display: none;
+}
+
+/* Y mostramos la de escritorio */
+.hero-image-desktop {
+  display: block;
+}
+
+/* En pantallas pequeñas, invertimos */
+@media (max-width: 768px) {
+  .hero-image-mobile {
+    display: block;
+    margin: 20px 0;
+    text-align: center;
+  }
+
+  .hero-image-desktop {
+    display: none;
+  }
+
+  .hero-content {
+    flex-direction: column;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+}
+@media (min-width: 768px) {
+  .img-terapia-escritorio {
+    max-width: 280px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+  }
+}
+@media (min-width: 768px) {
+  .texto-paso {
+    color: #000;         /* Negro puro */
+    font-weight: normal;
+    text-align: center;
+    font-size: 16px;
+  }
+
+  .titulo-paso {
+    font-weight: 700;    /* Negrita */
+    color: #000;
+    text-align: center;
+    margin-top: 10px;
+  }
+}
+.texto-paso {
+  color: #000;
+  font-weight: normal;
+  text-align: center;
+  font-size: 16px;
+}
+
+.titulo-paso {
+  font-weight: 700;
+  color: #000;
+  text-align: center;
+  margin-top: 10px;
+}
+
+@media (min-width: 768px) {
+  .img-terapia-escritorio {
+    max-width: 280px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+  }
+}
+
+.swiper-pagination-bullet {
+  background: #ccc;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: #000;
+}
+
+.swiper-pagination {
+  position: relative;
+  z-index: 10;
+  margin-top: 10px;
+}
+.titulo-paso {
+  min-height: 80px;
+}
+
+.texto-paso {
+  min-height: 160px;
+}
